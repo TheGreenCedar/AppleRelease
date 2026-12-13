@@ -682,6 +682,34 @@
             "export_contract": "apple_processed_mono16k_v1",
             "progress_contract": "audio_queue_fence_v1"
           }
+        },
+        {
+          "run_id": 49104031948,
+          "artifact_id": 16671693908,
+          "source_commit": "fa6dd0ae71a7221ccd682d80da4e793ea4615b0f",
+          "artifact_name": "Speakerdesk-fa6dd0ae71a7221ccd682d80da4e793ea4615b0f-adhoc",
+          "artifact_sha256": "5d539112d1dc883bf9d265680895069917b7cafb7d91d6f0cd0e85e2e0a9541e",
+          "version": "0.8.3",
+          "files": [
+            {
+              "filename": "Speakerdesk_0.8.3_AppleSilicon.dmg",
+              "bytes": 71109249,
+              "sha256": "ee1f73b423ebe8d8abd75a1867e851039c3b1380457f659685e597ed94c92d38"
+            },
+            {
+              "filename": "Speakerdesk_0.8.3_AppleSilicon.app.zip",
+              "bytes": 61471940,
+              "sha256": "57939221e9243b9789976584c9025aaec9bd9651c6fe34708cd9d3706ae4d76f"
+            }
+          ],
+          "archive_bytes": 130878559,
+          "runtime_kind": "native",
+          "updater": true,
+          "capture_capability": {
+            "capability_version": "apple_input_node_output_route_v1",
+            "export_contract": "apple_processed_mono16k_v1",
+            "progress_contract": "audio_queue_fence_v1"
+          }
         }
       ],
       "updater_public_key": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDdERkFCNDE4OTY5RjUzOTYKUldTV1U1K1dHTFQ2Zlh3bStBV0hkZ2FUYkpzd0hNQ1hoU0crTk1Wb1RKdjVUVzRscHkrQ051TlQK"
